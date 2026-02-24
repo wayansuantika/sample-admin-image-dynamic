@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - Trainer Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">Admin Panel</h1>
+    <a class="admin-link" href="index.html">Back to Home</a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Edit Banner Content</h2>
+
+      <label for="titleInput">Banner Title</label>
+      <input id="titleInput" type="text" placeholder="Enter banner title" />
+
+      <label for="textInput">Banner Text</label>
+      <textarea id="textInput" rows="4" placeholder="Enter banner text"></textarea>
+
+      <label for="imageUrlInput">Banner Image URL (optional)</label>
+      <input id="imageUrlInput" type="url" placeholder="https://example.com/banner.jpg" />
+
+      <label for="imageFileInput">Or Upload Image</label>
+      <input id="imageFileInput" type="file" accept="image/*" />
+
+      <div class="actions">
+        <button id="saveBtn" type="button">Save Changes</button>
+        <button id="resetBtn" type="button" class="secondary">Reset Default</button>
+      </div>
+
+      <p id="statusMsg" class="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
